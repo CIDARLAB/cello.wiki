@@ -1,9 +1,9 @@
-# Response Function
+## Response Function
 
-# ymax
+## ymax
 
-# ymin
+## ymin
 
-# K
+## K
 
-# n
+## n
