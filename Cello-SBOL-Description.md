@@ -13,3 +13,5 @@
 ## Gate Color Hexcode
 
 ## Group Name
+
+## Family
