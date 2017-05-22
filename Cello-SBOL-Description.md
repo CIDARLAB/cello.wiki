@@ -7,3 +7,7 @@
 ## K
 
 ## n
+
+## Gate Type
+
+## Gate Color Hexcode
