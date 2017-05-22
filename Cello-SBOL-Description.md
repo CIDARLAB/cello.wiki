@@ -11,3 +11,5 @@
 ## Gate Type
 
 ## Gate Color Hexcode
+
+## Group Name
